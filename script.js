@@ -70,3 +70,24 @@ menuToggle.addEventListener("click", () => {
     nav.classList.toggle("active");
 
 });
+
+
+// ============================================
+// INFORMAÇÕES DO RESTAURANTE
+// ============================================
+
+const logoRestaurante = document.getElementById("logo-restaurante");
+const eyebrowRestaurante = document.getElementById("eyebrow-restaurante");
+const footerRestaurante = document.getElementById("footer-restaurante");
+
+if (logoRestaurante) {
+    logoRestaurante.textContent = restaurante.nome;
+}
+
+if (eyebrowRestaurante) {
+    eyebrowRestaurante.textContent = restaurante.nome.toUpperCase();
+}
+
+if (footerRestaurante) {
+    footerRestaurante.textContent = restaurante.nome;
+}
