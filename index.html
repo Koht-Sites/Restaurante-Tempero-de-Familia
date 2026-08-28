@@ -1,21 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <title>Restaurante Executive Gastronomia</title>
-
-    <meta
-        name="description"
-        content="Restaurante Executive Gastronomia — almoço, buffet e gastronomia em São José dos Pinhais."
-    >
-
+    <title>Restaurante Tempero de Família</title>
+    <meta name="description" content="Restaurante Tempero de Família em São José dos Pinhais.">
     <meta name="theme-color" content="#151515">
 
     <link rel="stylesheet" href="style.css">
@@ -23,558 +13,304 @@
 
 <body>
 
-    <!-- ================= HEADER ================= -->
+<header class="header">
+    <a href="#inicio" class="logo">Tempero de Família</a>
 
-    <header class="header">
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
 
-        <a href="#inicio" class="logo" id="logo-restaurante">
-    Executive
-</a>
+    <nav class="nav">
+        <a href="#inicio">Início</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#fotos">Fotos</a>
+        <a href="#localizacao">Localização</a>
+    </nav>
 
-       <button class="menu-toggle" aria-label="Abrir menu">
-    ☰
-</button>
+    <a href="https://maps.app.goo.gl/w2eEqJk4neAduq1LA"
+       target="_blank"
+       class="header-button">
+        Como chegar
+    </a>
+</header>
 
-<nav class="nav">
+<main>
 
-    <a href="#inicio">Início</a>
+<section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
 
-    <a href="#experiencia">Experiência</a>
+    <div class="hero-content">
+        <span class="eyebrow">TEMPERO DE FAMÍLIA</span>
 
-    <a href="#cardapio">Cardápio</a>
+        <h1>
+            Sabor que lembra
+            <span>casa.</span>
+        </h1>
 
-    <a href="#sobre">Sobre</a>
+        <p>
+            Uma boa refeição, variedade e aquele tempero
+            especial para aproveitar seu dia.
+        </p>
 
-    <a href="#fotos">Fotos</a>
+        <div class="hero-buttons">
+            <a href="#cardapio" class="button button-primary">Conheça nosso cardápio</a>
+            <a href="#localizacao" class="button button-secondary">Ver localização</a>
+        </div>
+    </div>
+</section>
 
-    <a href="#localizacao">Localização</a>
+<section id="experiencia" class="experience">
+    <div class="section-heading">
+        <span>UMA EXPERIÊNCIA CASEIRA</span>
+        <h2>Sabor e carinho em cada refeição</h2>
+        <p>Uma opção para aproveitar uma comida gostosa em São José dos Pinhais.</p>
+    </div>
 
-</nav>
+    <div class="experience-grid">
+        <article class="experience-card">
+            <div class="experience-icon">🍽️</div>
+            <h3>Almoço</h3>
+            <p>Uma refeição completa para o seu dia.</p>
+        </article>
 
-        <a
-            href="https://maps.app.goo.gl/qAbsf2LRnFmdnsd49"
-            target="_blank"
-            class="header-button"
-        >
-            Como chegar
+        <article class="experience-card">
+            <div class="experience-icon">🥗</div>
+            <h3>Variedade</h3>
+            <p>Opções diferentes para todos os gostos.</p>
+        </article>
+
+        <article class="experience-card">
+            <div class="experience-icon">👨‍🍳</div>
+            <h3>Tempero</h3>
+            <p>Sabores preparados com aquele toque especial.</p>
+        </article>
+
+        <article class="experience-card">
+            <div class="experience-icon">🏠</div>
+            <h3>Família</h3>
+            <p>Um ambiente acolhedor para sua refeição.</p>
+        </article>
+    </div>
+</section>
+
+<section id="cardapio" class="menu-section">
+    <div class="section-heading">
+        <span>NOSSO CARDÁPIO</span>
+        <h2>Comida com sabor de casa</h2>
+        <p>Confira algumas das opções do Tempero de Família.</p>
+    </div>
+
+    <div class="menu-grid">
+        <article class="menu-card">
+            <div class="menu-image">
+                <img src="images/prato-1.jpg" alt="Prato do Tempero de Família">
+            </div>
+            <div class="menu-content">
+                <h3>Pratos principais</h3>
+                <p>Opções saborosas para sua refeição.</p>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <div class="menu-image">
+                <img src="images/prato-2.jpg" alt="Comida do Tempero de Família">
+            </div>
+            <div class="menu-content">
+                <h3>Buffet</h3>
+                <p>Monte seu prato com suas opções favoritas.</p>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <div class="menu-image">
+                <img src="images/prato-3.jpg" alt="Comida caseira">
+            </div>
+            <div class="menu-content">
+                <h3>Sabores da casa</h3>
+                <p>Variedade para deixar seu almoço ainda melhor.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section id="sobre" class="about">
+    <div class="about-image">
+        <img src="images/hero.jpg" alt="Tempero de Família">
+    </div>
+
+    <div class="about-content">
+        <span class="eyebrow">SOBRE O TEMPERO DE FAMÍLIA</span>
+
+        <h2>
+            Comida com
+            <span>jeito de casa.</span>
+        </h2>
+
+        <p>
+            O Tempero de Família oferece uma experiência
+            voltada para quem gosta de uma boa refeição.
+        </p>
+
+        <p>
+            Uma opção para almoçar bem em São José dos Pinhais,
+            com variedade e sabor.
+        </p>
+
+        <a href="#localizacao" class="button button-primary">
+            Conheça o restaurante
+        </a>
+    </div>
+</section>
+
+<!-- ================= FOTOS ================= -->
+
+<section id="fotos" class="gallery-section">
+
+    <div class="section-heading">
+
+        <span>
+            GALERIA
+        </span>
+
+        <h2>
+            Conheça nosso espaço
+        </h2>
+
+        <p>
+            Um pouco da experiência do restaurante.
+        </p>
+
+    </div>
+
+    <div class="gallery">
+
+        <!-- IMAGEM GRANDE -->
+        <div class="gallery-item large">
+
+            <img
+                src="images/hero.jpg"
+                alt="Restaurante"
+            >
+
+        </div>
+
+
+        <!-- IMAGEM DOS PRATOS PRINCIPAIS -->
+        <div class="gallery-item">
+
+            <img
+                src="images/prato-1.jpg"
+                alt="Prato do restaurante"
+            >
+
+        </div>
+
+
+        <!-- IMAGEM QUE NÃO ESTÁ NOS PRATOS -->
+        <div class="gallery-item">
+
+            <img
+                src="images/prato-4.jpg"
+                alt="Comida do restaurante"
+            >
+
+        </div>
+
+
+        <!-- OUTRA DOS PRATOS PRINCIPAIS -->
+        <div class="gallery-item">
+
+            <img
+                src="images/prato-2.jpg"
+                alt="Especialidade do restaurante"
+            >
+
+        </div>
+
+
+        <!-- OUTRA IMAGEM QUE NÃO ESTÁ NOS PRATOS -->
+        <div class="gallery-item">
+
+            <img
+                src="images/prato-5.jpg"
+                alt="Ambiente do restaurante"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="localizacao" class="location">
+    <div class="location-content">
+
+        <span class="eyebrow">VENHA NOS VISITAR</span>
+
+        <h2>
+            Seu próximo almoço
+            <span>pode ser aqui.</span>
+        </h2>
+
+        <div class="location-info">
+
+            <div class="info-item">
+                <span>📍 ENDEREÇO</span>
+                <p>
+                    R. João Zarpelon, 811, Loja 1<br>
+                    Costeira<br>
+                    São José dos Pinhais - PR
+                </p>
+            </div>
+
+            <div class="info-item">
+                <span>🕐 HORÁRIO</span>
+                <p>
+                    Segunda a sexta<br>
+                    Consulte o horário atualizado
+                </p>
+            </div>
+
+            <div class="info-item">
+                <span>📞 TELEFONE</span>
+                <p>(41) 99872-7433</p>
+            </div>
+
+        </div>
+
+        <a href="https://maps.app.goo.gl/w2eEqJk4neAduq1LA"
+           target="_blank"
+           class="button button-primary">
+            📍 Abrir no Google Maps
         </a>
 
-    </header>
-
-
-    <main>
-
-        <!-- ================= HERO ================= -->
-
-        <section id="inicio" class="hero">
-
-            <div class="hero-overlay"></div>
-
-            <div class="hero-content">
-
-<span class="eyebrow" id="eyebrow-restaurante">
-    RESTAURANTE EXECUTIVE
-</span>
-
-                <h1>
-                    Um almoço
-                    <span>para aproveitar.</span>
-                </h1>
-
-                <p>
-                    Gastronomia, variedade e qualidade
-                    para tornar seu almoço ainda melhor.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a
-                        href="#cardapio"
-                        class="button button-primary"
-                    >
-                        Conheça nosso cardápio
-                    </a>
-
-                    <a
-                        href="#localizacao"
-                        class="button button-secondary"
-                    >
-                        Ver localização
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= DESTAQUES ================= -->
-
-        <section id="experiencia" class="experience">
-
-            <div class="section-heading">
-
-                <span>
-                    UMA EXPERIÊNCIA COMPLETA
-                </span>
-
-                <h2>
-                    Sabor e variedade no seu almoço
-                </h2>
-
-                <p>
-                    Um espaço pensado para você aproveitar
-                    uma boa refeição com tranquilidade.
-                </p>
-
-            </div>
-
-
-            <div class="experience-grid">
-
-                <article class="experience-card">
-
-                    <div class="experience-icon">
-                        🍽️
-                    </div>
-
-                    <h3>
-                        Buffet
-                    </h3>
-
-                    <p>
-                        Variedade de pratos para você
-                        montar sua refeição do seu jeito.
-                    </p>
-
-                </article>
-
-
-                <article class="experience-card">
-
-                    <div class="experience-icon">
-                        🥗
-                    </div>
-
-                    <h3>
-                        Variedade
-                    </h3>
-
-                    <p>
-                        Diferentes opções para deixar
-                        seu almoço ainda mais completo.
-                    </p>
-
-                </article>
-
-
-                <article class="experience-card">
-
-                    <div class="experience-icon">
-                        👨‍🍳
-                    </div>
-
-                    <h3>
-                        Qualidade
-                    </h3>
-
-                    <p>
-                        Uma experiência gastronômica
-                        pensada em cada detalhe.
-                    </p>
-
-                </article>
-
-
-                <article class="experience-card">
-
-                    <div class="experience-icon">
-                        🏠
-                    </div>
-
-                    <h3>
-                        Ambiente
-                    </h3>
-
-                    <p>
-                        Um espaço agradável para aproveitar
-                        seu almoço.
-                    </p>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= CARDÁPIO ================= -->
-
-        <section id="cardapio" class="menu-section">
-
-            <div class="section-heading">
-
-                <span>
-                    NOSSO CARDÁPIO
-                </span>
-
-                <h2>
-                    Opções para todos os gostos
-                </h2>
-
-                <p>
-                    Confira algumas das opções
-                    disponíveis no restaurante.
-                </p>
-
-            </div>
-
-
-            <div class="menu-grid">
-
-
-                <article class="menu-card">
-
-                    <div class="menu-image">
-
-                        <img
-                            src="images/prato-1.jpg"
-                            alt="Prato servido no Restaurante Executive"
-                        >
-
-                    </div>
-
-                    <div class="menu-content">
-
-                        <h3>
-                            Pratos principais
-                        </h3>
-
-                        <p>
-                            Opções variadas para
-                            seu almoço.
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <article class="menu-card">
-
-                    <div class="menu-image">
-
-                        <img
-                            src="images/prato-2.jpg"
-                            alt="Opção do buffet do Restaurante Executive"
-                        >
-
-                    </div>
-
-                    <div class="menu-content">
-
-                        <h3>
-                            Buffet
-                        </h3>
-
-                        <p>
-                            Monte seu prato com
-                            suas opções favoritas.
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <article class="menu-card">
-
-                    <div class="menu-image">
-
-                        <img
-                            src="images/prato-3.jpg"
-                            alt="Comida do Restaurante Executive"
-                        >
-
-                    </div>
-
-                    <div class="menu-content">
-
-                        <h3>
-                            Sabores especiais
-                        </h3>
-
-                        <p>
-                            Variedade para deixar
-                            seu almoço ainda melhor.
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= SOBRE ================= -->
-
-        <section id="sobre" class="about">
-
-            <div class="about-image">
-
-                <img
-                    src="images/hero.jpg"
-                    alt="Restaurante Executive Gastronomia"
-                >
-
-            </div>
-
-
-            <div class="about-content">
-
-                <span class="eyebrow">
-                    SOBRE O EXECUTIVE
-                </span>
-
-                <h2>
-                    Um lugar para
-                    <span>comer bem.</span>
-                </h2>
-
-                <p>
-                    O Restaurante Executive Gastronomia
-                    oferece uma experiência voltada para
-                    quem procura uma boa refeição durante
-                    o dia.
-                </p>
-
-                <p>
-                    Com opções variadas e um ambiente
-                    agradável, é uma opção para seu almoço
-                    em São José dos Pinhais.
-                </p>
-
-                <a
-                    href="#localizacao"
-                    class="button button-primary"
-                >
-                    Conheça o restaurante
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= FOTOS ================= -->
-
-        <section id="fotos" class="gallery-section">
-
-            <div class="section-heading">
-
-                <span>
-                    GALERIA
-                </span>
-
-                <h2>
-                    Conheça nosso espaço
-                </h2>
-
-                <p>
-                    Um pouco da experiência
-                    do Restaurante Executive.
-                </p>
-
-            </div>
-
-
-            <div class="gallery">
-
-                <div class="gallery-item large">
-
-                    <img
-                        src="images/hero22.png"
-                        alt="Restaurante Executive"
-                    >
-
-                </div>
-
-
-                <div class="gallery-item">
-
-                    <img
-                        src="images/prato-1.jpg"
-                        alt="Prato do restaurante"
-                    >
-
-                </div>
-
-
-                <div class="gallery-item">
-
-                    <img
-                        src="images/prato-2.jpg"
-                        alt="Buffet do restaurante"
-                    >
-
-                </div>
-
-
-                <div class="gallery-item">
-
-                    <img
-                        src="images/prato-3.jpg"
-                        alt="Comida do restaurante"
-                    >
-
-                </div>
-
-                <div class="gallery-item">
-
-    <img
-        src="images/prato-4.jpg"
-        alt="Ambiente do Restaurante Executive"
-    >
-
-</div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= LOCALIZAÇÃO ================= -->
-
-        <section id="localizacao" class="location">
-
-            <div class="location-content">
-
-                <span class="eyebrow">
-                    VENHA NOS VISITAR
-                </span>
-
-                <h2>
-                    Seu próximo almoço
-                    <span>pode ser aqui.</span>
-                </h2>
-
-                <div class="location-info">
-
-                    <div class="info-item">
-
-                        <span>📍 ENDEREÇO</span>
-
-                        <p>
-                            R. Joaquim Ferreira Claudino,
-                            350 - fundos<br>
-                            Cruzeiro,
-                            São José dos Pinhais - PR
-                        </p>
-
-                    </div>
-
-
-                    <div class="info-item">
-
-                        <span>🕐 HORÁRIO</span>
-
-                        <p>
-                            Segunda a sexta<br>
-                            11:00 às 15:00
-                        </p>
-
-                    </div>
-
-
-                    <div class="info-item">
-
-                        <span>📞 TELEFONE</span>
-
-                        <p>
-                            (41) 3283-6829
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <a
-                    href="https://maps.app.goo.gl/qAbsf2LRnFmdnsd49"
-                    target="_blank"
-                    class="button button-primary"
-                >
-                    📍 Abrir no Google Maps
-                </a>
-
-            </div>
-
-        </section>
-
-
-    </main>
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer class="footer">
-
-        <div class="footer-main">
-
-            <div>
-
-                <strong id="footer-restaurante">
-    Restaurante Executive Gastronomia
-</strong>
-
-                <p>
-                    Gastronomia e bons momentos.
-                </p>
-
-            </div>
-
-
-            <div class="footer-links">
-
-                <a href="#inicio">
-                    Início
-                </a>
-
-                <a href="#cardapio">
-                    Cardápio
-                </a>
-
-                <a href="#sobre">
-                    Sobre
-                </a>
-
-                <a href="#localizacao">
-                    Localização
-                </a>
-
-            </div>
-
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-main">
+        <div>
+            <strong>Restaurante Tempero de Família</strong>
+            <p>Sabor que lembra casa.</p>
         </div>
 
-
-        <div class="footer-bottom">
-
-            <p>
-                © 2026 Restaurante Executive Gastronomia
-            </p>
-
+        <div class="footer-links">
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#localizacao">Localização</a>
         </div>
+    </div>
 
-    </footer>
+    <div class="footer-bottom">
+        <p>© 2026 Restaurante Tempero de Família</p>
+    </div>
+</footer>
 
-
-   <script src="config.js"></script>
+<script src="config.js"></script>
 <script src="script.js"></script>
 
 </body>
-
 </html>

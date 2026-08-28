@@ -5,17 +5,13 @@
 :root {
 
     --primary: #c99a52;
-
     --primary-light: #e1b978;
 
     --background: #111111;
-
     --background-light: #181818;
-
     --card: #202020;
 
     --text: #ffffff;
-
     --text-muted: #aaaaaa;
 
     --border: rgba(255, 255, 255, 0.09);
@@ -30,9 +26,7 @@
 * {
 
     margin: 0;
-
     padding: 0;
-
     box-sizing: border-box;
 
 }
@@ -88,7 +82,6 @@ a {
     position: fixed;
 
     top: 0;
-
     left: 0;
 
     width: 100%;
@@ -105,7 +98,8 @@ a {
 
     z-index: 1000;
 
-    background: rgba(17, 17, 17, 0.88);
+    background:
+        rgba(17, 17, 17, 0.88);
 
     backdrop-filter: blur(14px);
 
@@ -575,11 +569,15 @@ a {
 }
 
 
+/* ================================
+   FOTOS DO CARDÁPIO
+================================ */
+
 .menu-image {
 
     width: 100%;
 
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 10;
 
     overflow: hidden;
 
@@ -596,16 +594,54 @@ a {
 
     object-fit: cover;
 
+    object-position: center;
+
     transition:
         transform 0.6s ease;
 
 }
 
 
+/* FOTO 1 */
+
+.menu-card:nth-child(1)
+.menu-image img {
+
+    object-position:
+        center 70%;
+
+}
+
+
+/* FOTO 2 */
+
+.menu-card:nth-child(2)
+.menu-image img {
+
+    object-position:
+        center 70%;
+
+}
+
+
+/* FOTO 3 */
+
+.menu-card:nth-child(3)
+.menu-image img {
+
+    object-position:
+        center 45%;
+
+}
+
+
+/* HOVER MAIS SUAVE */
+
 .menu-card:hover
 .menu-image img {
 
-    transform: scale(1.05);
+    transform:
+        scale(1.02);
 
 }
 
@@ -788,6 +824,8 @@ a {
 
     object-fit: cover;
 
+    object-position: center;
+
     transition:
         transform 0.6s ease;
 
@@ -796,7 +834,8 @@ a {
 
 .gallery-item:hover img {
 
-    transform: scale(1.05);
+    transform:
+        scale(1.02);
 
 }
 
@@ -1053,7 +1092,8 @@ a {
 
     .gallery-item.large {
 
-        grid-row: span 1;
+        grid-row:
+            span 1;
 
     }
 
@@ -1064,7 +1104,6 @@ a {
             1fr;
 
     }
-
 
 }
 
@@ -1192,7 +1231,8 @@ a {
 
     .experience-grid {
 
-        grid-template-columns: 1fr;
+        grid-template-columns:
+            1fr;
 
     }
 
@@ -1206,7 +1246,8 @@ a {
 
     .menu-grid {
 
-        grid-template-columns: 1fr;
+        grid-template-columns:
+            1fr;
 
     }
 
@@ -1377,9 +1418,11 @@ a {
 
         gap: 18px;
 
-        background: rgba(17, 17, 17, 0.97);
+        background:
+            rgba(17, 17, 17, 0.97);
 
-        border-top: 1px solid var(--border);
+        border-top:
+            1px solid var(--border);
 
     }
 
